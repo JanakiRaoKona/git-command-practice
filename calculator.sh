@@ -2,4 +2,5 @@
 #built a calculator
 #
 x = a + b
-y = c + d 
+y = c + d
+z = e + f
